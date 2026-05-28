@@ -1,6 +1,7 @@
 {
   "name": "sawirricardo/waldom-php",
   "description": "Waldom APIs PHP SDK",
+  "version": "0.0.1",
   "type": "library",
   "keywords": [
     "Sawirricardo",
