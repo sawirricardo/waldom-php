@@ -1,0 +1,27 @@
+{
+  "name": "sawirricardo/waldom-php",
+  "description": "Waldom APIs PHP SDK",
+  "type": "library",
+  "keywords": [
+    "Sawirricardo",
+    "waldom-php"
+  ],
+  "homepage": "https://github.com/sawirricardo/waldom-php",
+  "license": "MIT",
+  "require": {
+    "php": "^8.2",
+    "saloonphp/saloon": "^3.0|^4.0",
+    "spatie/laravel-data": "^3.0|^4.0"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.0|^11.0|^12.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Sawirricardo\\Waldom\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": "vendor/bin/phpunit"
+  }
+}
